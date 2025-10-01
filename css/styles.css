@@ -1,0 +1,23 @@
+:root{
+    --main-color: rgb(3, 1, 28);
+    --php:#000;
+    --bootstrap:#60408c;
+    --laravel: #d9d9d9;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #03011c !important;
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
+ul{
+    margin: 0;
+    list-style: none;
+}

@@ -1,0 +1,517 @@
+<!doctype html>
+<html lang="en" data-bs-theme="auto">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Navbar Template · Bootstrap v5.3</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"/>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/carousel.css">
+    <link rel="stylesheet" href="css/carousel.rtl.css">
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body>
+    <header>
+      <nav
+        class="navbar navbar-expand-lg navbar-dark bg-dark"
+        aria-label="Offcanvas navbar large"
+      >
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#">daniel miguel</a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="offcanvas"
+            data-bs-target="#offcanvasNavbar2"
+            aria-controls="offcanvasNavbar2"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div
+            class="offcanvas offcanvas-end text-bg-dark"
+            tabindex="-1"
+            id="offcanvasNavbar2"
+            aria-labelledby="offcanvasNavbar2Label"
+          >
+            <div class="offcanvas-header">
+              <h5 class="offcanvas-title" id="offcanvasNavbar2Label">
+                Offcanvas
+              </h5>
+              <button
+                type="button"
+                class="btn-close btn-close-white"
+                data-bs-dismiss="offcanvas"
+                aria-label="Close"
+              ></button>
+            </div>
+            <div class="offcanvas-body">
+              <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+                <li class="nav-item">
+                  <a class="nav-link active" aria-current="page" href="#"
+                    >Home</a
+                  >
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" aria-current="page" href="#"
+                    >About</a
+                  >
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link " aria-current="page" href="#"
+                    >Service</a
+                  >
+                </li>
+                <li class="nav-item"><a class="nav-link" href="#">contact</a></li>
+                <li class="nav-item dropdown">
+                  <a
+                    class="nav-link dropdown-toggle"
+                    href="#"
+                    role="button"
+                    data-bs-toggle="dropdown"
+                    aria-expanded="false"
+                  >
+                    Dropdown
+                  </a>
+                  <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="#">Action</a></li>
+                    <li>
+                      <a class="dropdown-item" href="#">Another action</a>
+                    </li>
+                    <li><hr class="dropdown-divider" /></li>
+                    <li>
+                      <a class="dropdown-item" href="#">Something else here</a>
+                    </li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+        <div class="container col-xxl-8 px-4 py-5">
+        <div class="row flex-lg-row-reverse align-items-center g-5 py-5">
+          <div class="col-10 col-sm-8 col-lg-6">
+            <img
+              src="imgs/man.png"
+              class="d-block mx-lg-auto img-fluid"
+              alt="Bootstrap Themes"
+              width="700"
+              height="500"
+              loading="lazy"
+            />
+          </div>
+          <div class="col-lg-6">
+            <h1 class="display-5 fw-bold text-body-emphasis lh-1 mb-3">
+              salut je suis un UI/UX designer
+            </h1>
+            <p class="lead">
+              Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quidem vitae, hic quaerat maiores ipsa reiciendis fugit iusto assumenda, quo a repellat voluptatem sint aspernatur eligendi tempora, tenetur laudantium debitis nam.
+              Lorem ipsum dolor sit, amet consectetur adipisicing elit. At deserunt ullam eos ducimus itaque omnis ut, porro rem iusto numquam sit fuga vero repellendus esse, accusantium recusandae sed illo voluptas?
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </header>
+
+        <main >
+             <div class="container d-block mx-auto text-center mb-5">
+                <p> what i Do</p>
+                <h2 class="pb-2 text-center mb-4">service</h2>
+            </div>
+            <div id="myCarousel" class="carousel slide mb-6" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                <button type="button"
+                    data-bs-target="#myCarousel"
+                    data-bs-slide-to="0"
+                    class="active"
+                    aria-current="true"
+                    aria-label="Slide 1"
+                ></button>
+                <button
+                    type="button"
+                    data-bs-target="#myCarousel"
+                    data-bs-slide-to="1"
+                    aria-label="Slide 2"
+                ></button>
+                <button
+                    type="button"
+                    data-bs-target="#myCarousel"
+                    data-bs-slide-to="2"
+                    aria-label="Slide 3"
+                ></button>
+                            <button
+                    type="button"
+                    data-bs-target="#myCarousel"
+                    data-bs-slide-to="3"
+                    aria-label="Slide 4"
+                ></button>
+                </div>
+                <div class="carousel-inner">
+                <div class="carousel-item active">
+                        <svg
+                        aria-hidden="true"
+                        class="bd-placeholder-img"
+                        height="100%"
+                        preserveAspectRatio="xMidYMid slice"
+                        width="100%"
+                        xmlns="http://www.w3.org/2000/svg"
+                        >
+                        <rect
+                            width="100%"
+                            height="100%"
+                            fill="var(--main-color)"
+                        ></rect>
+                        </svg>
+                    <div class="container figma">
+                    <div class="carousel-caption text-center">
+                        <p><img src="imgs/figma.png" class="icon w-25"></p>
+                        <h1> FIGMA designer</h1>
+                        <p class="opacity-75">
+                        JE METS A votre disposition mes competences en figma pour realiser vos maquettes
+                        </p>
+                        <p>
+                        <a class="btn btn-lg btn-primary" href="#"> un example</a>
+                        </p>
+                    </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <svg
+                    aria-hidden="true"
+                    class="bd-placeholder-img"
+                    height="100%"
+                    preserveAspectRatio="xMidYMid slice"
+                    width="100%"
+                    xmlns="http://www.w3.org/2000/svg"
+                    >
+                    <rect
+                        width="100%"
+                        height="100%"
+                        fill="var(--php)"
+                    ></rect>
+                    </svg>
+                    <div class="container">
+                    <div class="carousel-caption text-center">
+                        <p><img src="imgs/php1.png" class="icon w-25"></p>
+                        <h1> PHP MY SQL</h1>
+                        <p>
+                        BESSOIN DE UN DEVELOPPEUR BACK END JE SUIS LA POUR VOUS AIDER a configurere vos base de donnees
+                        </p>
+                        <p><a class="btn btn-lg btn-primary" href="#">Learn more</a></p>
+                    </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <svg
+                    aria-hidden="true"
+                    class="bd-placeholder-img"
+                    height="100%"
+                    preserveAspectRatio="xMidYMid slice"
+                    width="100%"
+                    xmlns="http://www.w3.org/2000/svg"
+                    >
+                    <rect
+                        width="100%"
+                        height="100%"
+                        fill="var(--laravel)"
+                    ></rect>
+                    </svg>
+                    <div class="container">
+                    <div class="carousel-caption text-center"> ">
+                        <p><img src="imgs/laravel2.png" class="icon w-25"></p>
+                        <h1> LARAVEL.</h1>
+                        <p>
+                        ✨ Laravel – The PHP Framework for Web Artisans ✨
+                        </p>
+                        <p>
+                        <a class="btn btn-lg btn-primary" href="#">Browse gallery</a>
+                        </p>
+                    </div>
+                    </div>
+                </div>          
+                <div class="carousel-item">
+                    <svg
+                    aria-hidden="true"
+                    class="bd-placeholder-img"
+                    height="100%"
+                    preserveAspectRatio="xMidYMid slice"
+                    width="100%"
+                    xmlns="http://www.w3.org/2000/svg"
+                    >
+                    <rect
+                        width="100%"
+                        height="100%"
+                        fill="var(--bootstrap)"
+                    ></rect>
+                    </svg>
+                    <div class="container bg-dan">
+                    <div class="carousel-caption text-center ">
+                        <p><img src="imgs/booot.jpeg" class="icon w-25 "></p>
+                        <h1>BOOTSTRAP</h1>
+                        <p>
+                        Bootstrap, le framework front-end le plus populaire au monde, qui permet de créer rapidement des sites web modernes, réactifs et adapté
+                        s à tous les écrans grâce à une grille puissante et des composants prêts à l’emploi.
+                        </p>
+                        <p>
+                        <a class="btn btn-lg btn-primary" href="#">Browse gallery</a>
+                        </p>
+                    </div>
+                    </div>
+                </div>
+                </div>
+                <button
+                class="carousel-control-prev"
+                type="button"
+                data-bs-target="#myCarousel"
+                data-bs-slide="prev"
+                >
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+                </button>
+                <button
+                class="carousel-control-next"
+                type="button"
+                data-bs-target="#myCarousel"
+                data-bs-slide="next"
+                >
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+
+            <div class="container d-block mx-auto text-center mb-5">
+                <p> what i Did</p>
+                <h2 class="pb-2 text-center mb-4">service</h2>
+            </div>
+            <div class="album py-5 bg-body-tertiary">
+        <div class="container">
+          <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3">
+            <div class="col">
+              <div class="card shadow-sm">
+                <img 
+                  src="imgs/folio-1.jpg"
+                  aria-label="Placeholder: Thumbnail"
+                  class="bd-placeholder-img card-img-top"
+                  height="225"
+                  preserveAspectRatio="xMidYMid slice"
+                  role="img"
+                  width="100%"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <title>Placeholder</title>
+                  <rect width="100%" height="100%" fill="#55595c"></rect>
+                </svg>
+                <div class="card-body">
+                  <p class="card-text">
+                    This is a wider card with supporting text below as a natural
+                    lead-in to additional content. This content is a little bit
+                    longer.
+                  </p>
+                  <div
+                    class="d-flex justify-content-between align-items-center"
+                  >
+                    <div class="btn-group">
+                      <button
+                        type="button"
+                        class="btn btn-sm btn-outline-secondary"
+                      >
+                        preview
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card shadow-sm">
+                <img 
+                  src="imgs/folio-2.jpg"
+                  aria-label="Placeholder: Thumbnail"
+                  class="bd-placeholder-img card-img-top"
+                  height="225"
+                  preserveAspectRatio="xMidYMid slice"
+                  role="img"
+                  width="100%"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <title>Placeholder</title>
+                  <rect width="100%" height="100%" fill="#55595c"></rect>
+                </svg>
+                <div class="card-body">
+                  <p class="card-text">
+                    This is a wider card with supporting text below as a natural
+                    lead-in to additional content. This content is a little bit
+                    longer.
+                  </p>
+                  <div
+                    class="d-flex justify-content-between align-items-center"
+                  >
+                    <div class="btn-group">
+                      <button
+                        type="button"
+                        class="btn btn-sm btn-outline-secondary"
+                      >
+                        preview
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card shadow-sm">
+                <img 
+                  src="imgs/folio-3.jpg"
+                  aria-label="Placeholder: Thumbnail"
+                  class="bd-placeholder-img card-img-top"
+                  height="225"
+                  preserveAspectRatio="xMidYMid slice"
+                  role="img"
+                  width="100%"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <title>Placeholder</title>
+                  <rect width="100%" height="100%" fill="#55595c"></rect>
+                </svg>
+                <div class="card-body">
+                  <p class="card-text">
+                    This is a wider card with supporting text below as a natural
+                    lead-in to additional content. This content is a little bit
+                    longer.
+                  </p>
+                  <div
+                    class="d-flex justify-content-between align-items-center"
+                  >
+                    <div class="btn-group">
+                      <button
+                        type="button"
+                        class="btn btn-sm btn-outline-secondary"
+                      >
+                        preview
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+            </div>
+
+            <div class="container d-block mx-auto text-center mb-5">
+                <p>how much l change</p>
+                <h2 class="pb-2 text-center mb-4">MY Pricing</h2>
+            </div>
+
+            <div class="row row-cols-1 row-cols-md-3 mb-3 text-center">
+            <div class="col">
+                <div class="card mb-4 rounded-3 shadow-sm">
+                <div class="card-header py-3">
+                    <h4 class="my-0 fw-normal">Free</h4>
+                </div>
+                <div class="card-body">
+                    <h1 class="card-title pricing-card-title">
+                    $0<small class="text-body-secondary fw-light">/mo</small>
+                    </h1>
+                    <ul class="list-unstyled mt-3 mb-4">
+                    <li>10 users included</li>
+                    <li>2 GB of storage</li>
+                    <li>Email support</li>
+                    <li>Help center access</li>
+                    </ul>
+                    <button
+                    type="button"
+                    class="w-100 btn btn-lg btn-outline-primary"
+                    >
+                    Sign up for free
+                    </button>
+                </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card mb-4 rounded-3 shadow-sm">
+                <div class="card-header py-3">
+                    <h4 class="my-0 fw-normal">Pro</h4>
+                </div>
+                <div class="card-body">
+                    <h1 class="card-title pricing-card-title">
+                    $15<small class="text-body-secondary fw-light">/mo</small>
+                    </h1>
+                    <ul class="list-unstyled mt-3 mb-4">
+                    <li>20 users included</li>
+                    <li>10 GB of storage</li>
+                    <li>Priority email support</li>
+                    <li>Help center access</li>
+                    </ul>
+                    <button type="button" class="w-100 btn btn-lg btn-outline-primary">
+                    Get started
+                    </button>
+                </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card mb-4 rounded-3 shadow-sm ">
+                <div class="card-header py-3  ">
+                    <h4 class="my-0 fw-normal">Enterprise</h4>
+                </div>
+                <div class="card-body">
+                    <h1 class="card-title pricing-card-title">
+                    $29<small class="text-body-secondary fw-light">/mo</small>
+                    </h1>
+                    <ul class="list-unstyled mt-3 mb-4">
+                    <li>30 users included</li>
+                    <li>15 GB of storage</li>
+                    <li>Phone and email support</li>
+                    <li>Help center access</li>
+                    </ul>
+                    <button type="button" class="w-100 btn btn-lg btn-outline-primary">
+                    Contact us
+                    </button>
+                </div>
+                </div>
+            </div>
+            </div>
+
+        </main>
+
+    <div class="container">
+
+    </div>
+
+      <footer class="d-flex flex-wrap justify-content-between align-items-center py-3 px-4 my-4 border-top">
+        <div class="col-md-4 d-flex align-items-center">
+          <a
+            href="/"
+            class="mb-3 me-2 mb-md-0 text-body-secondary text-decoration-none lh-1"
+            aria-label="Bootstrap"
+          >
+            <svg class="bi" width="30" height="24" aria-hidden="true">
+              <use xlink:href="#bootstrap"></use>
+            </svg>
+          </a>
+          <span class="mb-3 mb-md-0 text-body-secondary"
+            >&copy; 2025 Company, Inc</span
+          >
+        </div>
+        <ul class="nav col-md-4 justify-content-end list-unstyled d-flex">
+          <li class="ms-3">
+            <a class="text-body-secondary" href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          </li>
+          <li class="ms-3">
+            <a class="text-body-secondary" href="#" aria-label="Facebook" > <i class="bi bi-facebook"></i></a>
+          </li>
+        </ul>
+      </footer>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+  
+  </body>
+</html>
